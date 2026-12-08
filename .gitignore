@@ -1,0 +1,9 @@
+# Slides da aula (não versionar)
+*.pdf
+
+# Arquivos da IDE
+.idea/
+.vscode/
+
+# Node
+node_modules/
